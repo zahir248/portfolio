@@ -6,3 +6,6 @@ node_modules/
 
 .vercel
 .env*
+
+# Generated on each deployment
+knowledge/embeddings.json

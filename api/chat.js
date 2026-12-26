@@ -1,5 +1,14 @@
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 const chunks = require("../knowledge/chunks.json");
+const { chunkText, fingerprint, embedTexts, withRetry } = require("./_embeddings.js");
+
+// Written during deployment by scripts/build-embeddings.cjs
+let built = null;
+try {
+  built = require("../knowledge/embeddings.json");
+} catch {
+  built = null;
+}
 
 const TOP_K = 4;
 const MAX_MESSAGE_LEN = 500;
@@ -86,24 +95,17 @@ function cosineSimilarity(a, b) {
   return dot / (Math.sqrt(normA) * Math.sqrt(normB));
 }
 
-async function embedTexts(genAI, texts) {
-  const modelName = process.env.GEMINI_EMBEDDING_MODEL || "gemini-embedding-001";
-  const model = genAI.getGenerativeModel({ model: modelName });
-  const vectors = [];
-  for (const text of texts) {
-    const result = await model.embedContent(text);
-    vectors.push(result.embedding.values);
-  }
-  return vectors;
-}
-
 async function ensureIndex(genAI) {
   if (indexedChunks) return indexedChunks;
+  if (built?.vectors?.length === chunks.length && built.fingerprint === fingerprint(chunks)) {
+    indexedChunks = chunks.map((chunk, i) => ({ ...chunk, embedding: built.vectors[i] }));
+    return indexedChunks;
+  }
+  // No usable file from the build: embed the knowledge here, in one request
   if (indexingPromise) return indexingPromise;
 
   indexingPromise = (async () => {
-    const texts = chunks.map((c) => `${c.title}\n${c.text}`);
-    const embeddings = await embedTexts(genAI, texts);
+    const embeddings = await embedTexts(genAI, chunks.map(chunkText));
     indexedChunks = chunks.map((chunk, i) => ({
       ...chunk,
       embedding: embeddings[i],
@@ -217,7 +219,7 @@ module.exports = async function handler(req, res) {
     return res.status(500).json({ error: "Server is missing GEMINI_API_KEY." });
   }
 
-  if (!checkRateLimit(clientIp(req))) {
+  if (!(await checkRateLimit(clientIp(req)))) {
     return res.status(429).json({ error: "Too many messages. Try again later." });
   }
 
@@ -242,13 +244,15 @@ module.exports = async function handler(req, res) {
       model: process.env.GEMINI_MODEL || "gemini-3.5-flash-lite",
     });
 
-    const result = await model.generateContent({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.4,
-        maxOutputTokens: 512,
-      },
-    });
+    const result = await withRetry(() =>
+      model.generateContent({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.4,
+          maxOutputTokens: 512,
+        },
+      })
+    );
 
     const reply = stripMarkdown(result.response.text()?.trim() || "");
     if (!reply) {
@@ -261,6 +265,11 @@ module.exports = async function handler(req, res) {
     });
   } catch (err) {
     console.error("chat api error:", err);
+    if (err?.status === 429 || err?.status === 503) {
+      return res.status(503).json({
+        error: "The assistant is busy right now. Please try again in a minute.",
+      });
+    }
     return res.status(500).json({
       error: "Something went wrong answering that. Please try again.",
     });

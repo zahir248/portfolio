@@ -3,6 +3,9 @@
   "private": true,
   "version": "1.0.0",
   "description": "Zahir portfolio with Gemini RAG chatbot (Vercel)",
+  "scripts": {
+    "vercel-build": "node scripts/build-embeddings.cjs"
+  },
   "dependencies": {
     "@google/generative-ai": "^0.24.1"
   }
