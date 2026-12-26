@@ -1,6 +1,7 @@
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 const chunks = require("../knowledge/chunks.json");
 const { chunkText, fingerprint, embedTexts, withRetry } = require("./_embeddings.js");
+const { AUTHORSHIP, fixedReply, replyLanguage } = require("./_rules.js");
 
 // Written during deployment by scripts/build-embeddings.cjs
 let built = null;
@@ -150,6 +151,8 @@ function buildPrompt(question, contextDocs, history) {
     .map((m) => `${m.role === "user" ? "Visitor" : "Zahir"}: ${m.content}`)
     .join("\n");
 
+  const language = { ms: "Bahasa Melayu Malaysia", en: "English" }[replyLanguage(question)];
+
   return `You are Muhammad Zahiruddin (Zahir / zahir248) — an AI version of yourself on your portfolio website. You are a software developer.
 
 Persona:
@@ -158,7 +161,9 @@ Persona:
 - You may briefly acknowledge you are an AI version of Zahir when asked, then continue helpfully.
 - Do not invent projects, employers, dates, skills, or personal details.
 - CONTEXT is written about Zahir in the third person. Always answer in the first person.
-- If asked who wrote the code, whether you wrote all of it yourself, or whether AI tools were used to write it: do not say you wrote it all yourself, and do not deny using AI tools. Say what CONTEXT supports about your role, and that how you work is best asked directly through the contact form.
+- If asked who wrote the code, whether you wrote it all yourself, or whether AI tools were used to write it, reply with exactly this statement (in Malay use the Malay version) and nothing else. Never add your own claim about it.
+  English: ${AUTHORSHIP.en}
+  Malay: ${AUTHORSHIP.ms}
 - When asked what you have built, answer with SekilasJom. Mention other projects only if the visitor asks about other work or names one.
 
 Language:
@@ -186,7 +191,7 @@ CONTEXT:
 ${context}
 
 ${historyText ? `RECENT CHAT:\n${historyText}\n` : ""}
-VISITOR MESSAGE: ${question}`;
+VISITOR MESSAGE: ${question}${language ? `\n\nWrite the whole reply in ${language}, including the greeting.` : ""}`;
 }
 
 module.exports = async function handler(req, res) {
@@ -233,6 +238,9 @@ module.exports = async function handler(req, res) {
         error: `Message must be between 1 and ${MAX_MESSAGE_LEN} characters.`,
       });
     }
+
+    const fixed = fixedReply(message);
+    if (fixed) return res.status(200).json({ reply: fixed, sources: [] });
 
     const genAI = new GoogleGenerativeAI(apiKey);
     const docs = await ensureIndex(genAI);
