@@ -20,280 +20,243 @@ function t(en, ms) {
 // ---------- Document and paths ----------
 t('<html lang="en">', '<html lang="ms">');
 t('<title>Zahir | Software developer</title>', '<title>Zahir | Pembangun perisian</title>');
-t('content="Muhammad Zahiruddin (Zahir), software developer in Petaling Jaya. Eight web systems and apps in use, from a civic map of Malaysia to an organiser app on Google Play."',
-  'content="Muhammad Zahiruddin (Zahir), pembangun perisian di Petaling Jaya. Lapan sistem web dan aplikasi sedang digunakan, daripada peta maklumat awam Malaysia hingga aplikasi pengurus diri di Google Play."');
+t('content="Muhammad Zahiruddin (Zahir), software developer in Petaling Jaya. Creator of SekilasJom, a live map of Malaysia\'s elected representatives and state news."',
+  'content="Muhammad Zahiruddin (Zahir), pembangun perisian di Petaling Jaya. Pembina SekilasJom, peta langsung wakil rakyat dan berita setiap negeri di Malaysia."');
 t('href="style.css', 'href="../style.css');
 t('href="images/', 'href="../images/');
 t('src="images/', 'src="../images/');
+t('srcset="images/', 'srcset="../images/');
 t('href="site.webmanifest"', 'href="../site.webmanifest"');
 t('href="file/', 'href="../file/');
 t('src="chat.js', 'src="../chat.js');
+t('src="site.js', 'src="../site.js');
+t('-en.webp', '-ms.webp');
+t('iesb.com.my/sekilasjom/en/parlimen/', 'iesb.com.my/sekilasjom/parlimen/');
+t('href="https://iesb.com.my/sekilasjom/en"', 'href="https://iesb.com.my/sekilasjom/"');
 
 // ---------- Header ----------
-t('<a class="skip-link" href="#work">Skip to projects</a>', '<a class="skip-link" href="#work">Langkau ke projek</a>');
+t('>Skip to the project</a>', '>Langkau ke projek</a>');
 t('<nav aria-label="Main">', '<nav aria-label="Utama">');
-t('class="nav-link">Work</a>', 'class="nav-link">Projek</a>');
-t('class="nav-link">Capabilities</a>', 'class="nav-link">Keupayaan</a>');
+t('class="nav-link">Project</a>', 'class="nav-link">Projek</a>');
+t('class="nav-link nav-wide">Engineering</a>', 'class="nav-link nav-wide">Kejuruteraan</a>');
+t('class="nav-link nav-wide">Skills</a>', 'class="nav-link nav-wide">Kemahiran</a>');
 t('class="nav-link">About</a>', 'class="nav-link">Tentang</a>');
 t('class="nav-link">Contact</a>', 'class="nav-link">Hubungi</a>');
 t('<a class="lang-switch" href="ms/" lang="ms" hreflang="ms" aria-label="Baca dalam Bahasa Melayu">BM</a>',
   '<a class="lang-switch" href="../" lang="en" hreflang="en" aria-label="Read in English">EN</a>');
 
 // ---------- Hero ----------
-t('Muhammad Zahiruddin · Software developer · Petaling Jaya · <span class="eyebrow-open">Open to full-stack roles</span>',
-  'Muhammad Zahiruddin · Pembangun perisian · Petaling Jaya · <span class="eyebrow-open">Mencari jawatan full-stack</span>');
-t('I build websites and mobile apps that people use every day.',
-  'Saya membina laman web dan aplikasi mudah alih untuk kegunaan harian.');
-t('Eight are in use right now, including a map of Malaysia\'s elected representatives, an Android organiser app on Google Play, an AI report writer for PR teams and a conference ticket shop.',
-  'Lapan sedang digunakan sekarang, termasuk peta wakil rakyat Malaysia, aplikasi pengurus diri Android di Google Play, penulis laporan AI untuk pasukan perhubungan awam dan kedai tiket persidangan.');
-t('class="btn btn-primary">See the projects</a>', 'class="btn btn-primary">Lihat projek</a>');
-t('>Download résumé (PDF)</a>', '>Muat turun resume (PDF)</a>');
-t('<nav class="hero-index" aria-label="Projects">', '<nav class="hero-index" aria-label="Projek">');
-t('<p class="hero-index-title">Live now</p>', '<p class="hero-index-title">Sedang digunakan</p>');
-t('<span class="hero-index-kind">Who is my MP map</span>', '<span class="hero-index-kind">Peta wakil rakyat</span>');
-t('<span class="hero-index-kind">Android app, Google Play</span>', '<span class="hero-index-kind">Aplikasi Android, Google Play</span>');
-t('<span class="hero-index-kind">AI report writer</span>', '<span class="hero-index-kind">Penulis laporan AI</span>');
-t('<span class="hero-index-kind">Conference tickets</span>', '<span class="hero-index-kind">Tiket persidangan</span>');
-t('<span class="hero-index-kind">Shipping company site</span>', '<span class="hero-index-kind">Laman syarikat perkapalan</span>');
-t('>Also live: MyGooners, EST Group, SMK Seremban 3</a>', '>Turut digunakan: MyGooners, EST Group, SMK Seremban 3</a>');
-t('<dt>Full-time experience</dt>', '<dt>Pengalaman sepenuh masa</dt>');
-t('<span id="statExperience">1 yr 6 mo</span>', '<span id="statExperience">1 tahun 6 bulan</span>');
-t('<span class="fact-note">+ 6 mo internship</span>', '<span class="fact-note">+ 6 bulan latihan industri</span>');
-t('<dt>Projects in use</dt>', '<dt>Projek yang digunakan</dt>');
-t('<span class="fact-note">Including 1 freelance and 2 of my own</span>', '<span class="fact-note">Termasuk 1 kerja bebas dan 2 projek sendiri</span>');
-t('<dt>Main tools</dt>', '<dt>Alat utama</dt>');
+t('>Contact me</a>', '>Hubungi saya</a>');
+t('>See the project</a>', '>Lihat projek</a>');
+t('>Download résumé</a>', '>Muat turun resume</a>');
+t('aria-label="Map of Malaysia divided into its 222 parliamentary seats"', 'aria-label="Peta Malaysia yang dibahagikan kepada 222 kerusi Parlimen"');
+t('>South China Sea</span>', '>Laut China Selatan</span>');
+t('>Pick a seat on the map, or type its name</label>', '>Pilih kerusi pada peta, atau taip namanya</label>');
+t('placeholder="Type a seat, e.g. Miri"', 'placeholder="Taip kerusi, contohnya Miri"');
+t('data-none="No seat matches that name."', 'data-none="Tiada kerusi yang sepadan."');
+t('data-see="See who represents it"', 'data-see="Lihat wakil rakyatnya"');
+t('Live from SekilasJom: {n} news stories from the past 72 hours, updated {t}. Darker states have more reports.',
+  'Terus daripada SekilasJom: {n} berita dalam tempoh 72 jam lalu, dikemas kini {t}. Negeri yang lebih gelap mempunyai lebih banyak laporan.');
+t('data-now="just now" data-min="{m} min ago" data-hour="{h} h ago"', 'data-now="sebentar tadi" data-min="{m} minit lalu" data-hour="{h} jam lalu"');
 
-t('<p class="contact-open"><span class="contact-open-label">Open to</span>Full-stack developer roles, or other roles that use web and mobile development, in the Klang Valley, in the office, hybrid or remote. I also take on freelance projects.</p>',
-  '<p class="contact-open"><span class="contact-open-label">Terbuka kepada</span>Jawatan pembangun full-stack, atau jawatan lain yang melibatkan pembangunan web dan aplikasi mudah alih, di Lembah Klang, sama ada di pejabat, secara hibrid atau jarak jauh. Saya juga menerima projek kerja bebas.</p>');
+// ---------- Project ----------
+t('Finding out who represents you in Malaysia, and what they are doing, used to mean searching through government portals, election results and many news sites. SekilasJom puts it on one map, in Malay and English, free for anyone.',
+  'Dahulu, untuk mengetahui siapa wakil rakyat anda dan apa yang mereka lakukan, anda perlu mencari dalam portal kerajaan, keputusan pilihan raya dan banyak laman berita. SekilasJom mengumpulkannya pada satu peta, dalam bahasa Melayu dan bahasa Inggeris, percuma untuk semua.');
+t('>Open SekilasJom <', '>Buka SekilasJom <');
+t('aria-label="What people use it for"', 'aria-label="Kegunaan SekilasJom"');
+t('<strong>Who is my MP?</strong>', '<strong>Siapa Ahli Parlimen saya?</strong>');
+t('Search an area, postcode or name, or share a location. Each seat has its representative, votes, history and contact details.',
+  'Cari kawasan, poskod atau nama, atau kongsi lokasi. Setiap kerusi memaparkan wakil rakyat, undi, sejarah dan butiran hubungan.');
+t('<strong>What is happening here?</strong>', '<strong>Apa yang berlaku di sini?</strong>');
+t('Headlines from 22 news outlets, grouped when they cover the same story and sorted by state and topic.',
+  'Tajuk berita daripada 22 portal, dikumpulkan apabila melaporkan perkara yang sama dan disusun mengikut negeri serta topik.');
+t('<strong>Was the promise kept?</strong>', '<strong>Adakah janji ditunaikan?</strong>');
+t('Budget 2027 measures and their status, each backed by an official document.', 'Langkah Belanjawan 2027 dan statusnya, setiap satu disokong dokumen rasmi.');
+t('<strong>Can I just ask?</strong>', '<strong>Boleh saya terus bertanya?</strong>');
+t("Questions in plain words, answered from the site's own data with a source under every sentence.",
+  'Soalan dalam ayat biasa, dijawab daripada data laman ini dengan sumber di bawah setiap ayat.');
+t('alt="Seat page for P.107 Sungai Buloh: the MP, votes won and contact details beside a map of the seat"', 'alt="Halaman kerusi P.107 Sungai Buloh: Ahli Parlimen, undi diperoleh dan butiran hubungan di sebelah peta kerusi"');
+t('alt="News panel listing the most widely reported stories beside the map of Malaysia"', 'alt="Panel berita yang menyenaraikan berita terkini di sebelah peta Malaysia"');
+t('alt="Government commitment tracker with counts of measures in force, in progress and announced"', 'alt="Penjejak komitmen kerajaan dengan bilangan langkah yang berkuat kuasa, dalam pelaksanaan dan diumumkan"');
+t('alt="Answer to the question who represents postcode 40150, with source links under each sentence"', 'alt="Jawapan kepada soalan siapa wakil rakyat poskod 40150, dengan pautan sumber di bawah setiap ayat"');
 
-// ---------- Plain words ----------
-t('<h2 id="plainTitle" class="plain-title">How I work</h2>', '<h2 id="plainTitle" class="plain-title">Cara saya bekerja</h2>');
-t('<h3>I find out what the business needs</h3>', '<h3>Saya mengenal pasti keperluan perniagaan</h3>');
-t('<p>Selling tickets online, taking orders, letting staff update their own website. I talk to the people involved until the problem is clear.</p>',
-  '<p>Menjual tiket dalam talian, menerima pesanan atau membolehkan kakitangan mengemas kini laman web sendiri. Saya berbincang dengan pihak yang terlibat sehingga masalahnya jelas.</p>');
-t('<h3>I build the website, app or system</h3>', '<h3>Saya membina laman web, aplikasi atau sistem</h3>');
-t('<p>The screens people use on their computer or phone, and the parts behind the scenes that store information, take payments and send emails.</p>',
-  '<p>Skrin yang digunakan orang ramai di komputer atau telefon, serta bahagian di sebalik tabir yang menyimpan maklumat, menerima bayaran dan menghantar e-mel.</p>');
-t('<h3>I put it online and keep it running</h3>', '<h3>Saya melancarkan dan memastikan sistem terus berjalan</h3>');
-t('<p>I launch it, fix problems when they come up, add new features, and show staff how to use it.</p>',
-  '<p>Saya melancarkannya, membaiki masalah apabila timbul, menambah ciri baharu dan mengajar kakitangan cara menggunakannya.</p>');
+// ---------- A day on the server ----------
+t('It updates itself, day and night.', 'Dikemas kini sendiri, siang dan malam.');
+t('A site like this goes out of date within hours if nobody looks after it. These are the main jobs that run on the server each day, in Malaysian time.',
+  'Laman seperti ini menjadi lapuk dalam beberapa jam jika tidak dijaga. Inilah kerja utama yang berjalan di pelayan setiap hari, mengikut waktu Malaysia.');
+t('>Show all 11 jobs</button>', '>Tunjukkan semua 11 kerja</button>');
+t('>12 am</span>', '>12 tgh mlm</span>');
+t('>6 am</span>', '>6 pagi</span>');
+t('>12 pm</span>', '>12 tgh hari</span>');
+t('>6 pm</span>', '>6 petang</span>');
+t('>Collect news from 22 outlets<', '>Kumpulkan berita daripada 22 portal<');
+t('>every 5 min<', '>setiap 5 minit<');
+t('>Summarise widely reported stories<', '>Ringkaskan berita yang banyak dilaporkan<');
+t('>every 10 min<', '>setiap 10 minit<');
+t('>Check for new election results<', '>Semak keputusan pilihan raya baharu<');
+t('>every hour<', '>setiap jam<');
+t(">Summarise MPs' speeches<", '>Ringkaskan ucapan Ahli Parlimen<');
+t('>every hour, at :35<', '>setiap jam, minit ke-35<');
+t('>Back up the database<', '>Sandarkan pangkalan data<');
+t('>after 3 am<', '>selepas 3 pagi<');
+t('>Watch official policy pages for changes<', '>Pantau perubahan laman dasar rasmi<');
+t('>6.10 am<', '>6.10 pagi<');
+t('>Update voters, population and economy<', '>Kemas kini pengundi, penduduk dan ekonomi<');
+t('>6.30 and 6.50 am<', '>6.30 dan 6.50 pagi<');
+t('>Read new parliamentary records<', '>Baca rekod baharu Parlimen<');
+t('>7 am, 9 pm<', '>7 pagi, 9 malam<');
+t('>Update prices and fuel<', '>Kemas kini harga barang dan minyak<');
+t('>7 am, 7 pm<', '>7 pagi, 7 malam<');
+t('>Write local news summaries by state<', '>Ringkaskan berita tempatan setiap negeri<');
+t('>8.23 am, 5.23 pm<', '>8.23 pagi, 5.23 petang<');
+t('>Refresh MPs, contacts, councils and schools<', '>Perbaharui data YB, PBT dan sekolah<');
+t('>Sundays, 4 to 6 am<', '>Ahad, 4 hingga 6 pagi<');
+t('Each main job records when it last finished. If one falls behind, the health page reports it. A separate check reads that page every hour from morning to night and opens a GitHub issue, so I get an email.',
+  'Setiap kerja utama merekodkan masa terakhir ia selesai. Jika ada yang tertangguh, halaman kesihatan melaporkannya. Satu semakan berasingan membaca halaman itu setiap jam dari pagi hingga malam dan membuka isu di GitHub, lalu saya menerima e-mel.');
 
-// ---------- Work ----------
-t('Eight projects, all in use today.', 'Lapan projek, semuanya sedang digunakan.');
-t('Every one of these is real and running. Click a picture to open the actual site.',
-  'Setiap projek ini nyata dan sedang beroperasi. Klik gambar untuk membuka laman yang sebenar.');
-t('<h4>The problem</h4>', '<h4>Masalah</h4>');
-t('<h4>What I built</h4>', '<h4>Apa yang saya bina</h4>');
-t('<h4>The result</h4>', '<h4>Hasil</h4>');
-t('<dt>Client</dt>', '<dt>Klien</dt>');
-t('<h3 class="more-title" id="more">Also live</h3>', '<h3 class="more-title" id="more">Turut digunakan</h3>');
-s = s.replace(/<p class="project-stack">Built with /g, '<p class="project-stack">Dibina dengan ');
-s = s.replace(/>Visit ([^<]+) <span aria-hidden="true">↗<\/span>/g, '>Lawati $1 <span aria-hidden="true">↗</span>');
-s = s.replace(/aria-label="Open ([^"]+) live site"/g, 'aria-label="Buka laman $1"');
+// ---------- Problems ----------
+t('<li>Tests</li>', '<li>Ujian</li>');
+t('<li>Build</li>', '<li>Binaan</li>');
+t('<li>Server pulls</li>', '<li>Pelayan menarik kod</li>');
+t('<li>Backup</li>', '<li>Sandaran</li>');
+t('<li>Live</li>', '<li>Laman sebenar</li>');
+t('The server fetches each release itself, so no server password is kept on GitHub. The database is backed up before its structure changes.',
+  'Pelayan mengambil sendiri setiap keluaran, jadi tiada kata laluan pelayan disimpan di GitHub. Pangkalan data disandarkan sebelum strukturnya diubah.');
 
-// mySekilas
-t('alt="mySekilas map of Malaysia with state governments and live news"', 'alt="Peta Malaysia mySekilas dengan kerajaan negeri dan berita terkini"');
-t('<p class="project-kind">My own project · Public information</p>', '<p class="project-kind">Projek sendiri · Maklumat awam</p>');
-t('A free website where anyone in Malaysia can find out who their elected representatives are, which party runs their state, and what is in the news there. In Malay and English.',
-  'Laman web percuma yang membolehkan sesiapa sahaja di Malaysia mengetahui siapa wakil rakyat mereka, parti yang memerintah negeri mereka dan berita terkini di negeri itu. Dalam bahasa Melayu dan bahasa Inggeris.');
-t('To find out who represents you and what is happening in your state, you would have to dig through government websites, election results and many news sites.',
-  'Untuk mengetahui siapa wakil rakyat anda dan apa yang berlaku di negeri anda, anda terpaksa menyemak laman web kerajaan, keputusan pilihan raya dan banyak laman berita.');
-t('<li>A map of Malaysia you can search by area, postcode or name</li>', '<li>Peta Malaysia yang boleh dicari mengikut kawasan, poskod atau nama</li>');
-t('<li>A "Who is my YB?" button that finds your representatives from your location, without your location ever leaving your phone or computer</li>',
-  '<li>Butang "Siapa YB saya?" yang mencari wakil rakyat anda berdasarkan lokasi, tanpa lokasi itu keluar dari telefon atau komputer anda</li>');
-t('<li>How many seats each party holds in Parliament, and who runs each state, checked against official government sites</li>',
-  '<li>Bilangan kerusi setiap parti di Parlimen dan kerajaan setiap negeri, disemak dengan laman rasmi kerajaan</li>');
-t('<li>News collected automatically from many Malaysian news sites, with the same story from different sites shown together and sorted by state and topic</li>',
-  '<li>Berita yang dikumpulkan secara automatik daripada banyak laman berita Malaysia; berita yang sama daripada laman berlainan dipaparkan bersama dan disusun mengikut negeri dan topik</li>');
-t('<li>Short AI-written summaries of big stories, and a daily round-up</li>', '<li>Ringkasan berita utama yang ditulis oleh AI, dan rumusan harian</li>');
-t('<li>A guide to who to contact about a problem, and a short political history</li>', '<li>Panduan tentang pihak yang patut dihubungi bagi sesuatu masalah, dan sejarah politik ringkas</li>');
+// ---------- Summary, project role and facts ----------
+t('I build web systems, and keep them working after launch.',
+  'Saya membina sistem web yang terus berfungsi.');
+t('I\'m Muhammad Zahiruddin, a software developer in Petaling Jaya, open to full-stack roles. This map comes from SekilasJom, a live website I built for people in Malaysia.',
+  'Saya Muhammad Zahiruddin, pembangun perisian di Petaling Jaya yang sedang mencari jawatan full-stack. Peta ini datang daripada SekilasJom, laman web yang saya bina untuk rakyat Malaysia.');
+t('In short',
+  'Secara ringkas');
+t('What I do',
+  'Apa yang saya buat');
+t('I turn a real need into a website or system people can use: I find out what is needed, build it, test it, put it online and look after it.',
+  'Saya menjadikan keperluan sebenar sebagai laman web atau sistem yang boleh digunakan: mengenal pasti keperluan, membina, menguji, melancarkan dan menjaganya.');
+t('What this page shows',
+  'Apa yang ada di sini');
+t('One system in detail instead of a long list. SekilasJom has to stay correct every day while the news, prices and people in office keep changing.',
+  'Satu sistem secara terperinci, bukan senarai yang panjang. SekilasJom perlu kekal tepat setiap hari walaupun berita, harga dan pemegang jawatan sentiasa berubah.');
+t('Why it matters to you',
+  'Kaitannya dengan anda');
+t('Your systems need the same things: data people can trust, updates that don\'t stop the work, and someone who notices when something breaks.',
+  'Sistem anda memerlukan perkara yang sama: data yang boleh dipercayai, kemas kini yang tidak mengganggu kerja, dan orang yang sedar apabila ada kerosakan.');
+t('It is my own project. I decide what goes into it, and look after the data, the releases and the server. It started in October 2026.',
+  'Ini projek saya sendiri. Saya menentukan kandungannya, serta menjaga data, pelancaran dan pelayannya. Projek ini bermula pada Oktober 2026.');
+t('<strong>Useful for:</strong>',
+  '<strong>Berguna untuk:</strong>');
+t('More than 350 automated tests run on each push, on both SQLite and MySQL. Code that passes usually reaches the live site in about 10 minutes.',
+  'Lebih 350 ujian automatik dijalankan pada setiap push, pada SQLite dan MySQL. Kod yang lulus biasanya sampai ke laman sebenar dalam kira-kira 10 minit.');
+t('Getting the facts right, and keeping them right',
+  'Memastikan fakta betul, dan kekal betul');
+t('Show technical details',
+  'Tunjukkan butiran teknikal');
+t('Hide technical details',
+  'Sembunyikan butiran teknikal');
+t('Every fact needs a record behind it',
+  'Setiap fakta perlu ada rekod');
+t('My rule for this site: a fact about a representative, a vote or a policy needs a proper record behind it, such as Parliament\'s portal or election records. Wikipedia supplies photos and a cross-check, never the facts.',
+  'Peraturan saya untuk laman ini: fakta tentang wakil rakyat, undi atau dasar mesti ada rekod yang sah, seperti portal Parlimen atau rekod pilihan raya. Wikipedia digunakan untuk foto dan semakan silang sahaja, bukan sumber fakta.');
+t('reports and dashboards, where someone will ask where a number came from.',
+  'laporan dan papan pemuka, apabila orang bertanya dari mana sesuatu angka datang.');
+t('Imports apply sources in a fixed order: election records first, then Parliament\'s portal for sitting MPs, then manual corrections kept in their own file with a source. Each import is compared with Wikipedia, and every mismatch is listed for a person to check.',
+  'Import menggunakan sumber mengikut turutan tetap: rekod pilihan raya dahulu, kemudian portal Parlimen bagi Ahli Parlimen semasa, kemudian pembetulan manual dalam fail berasingan berserta sumbernya. Setiap import dibandingkan dengan Wikipedia, dan setiap percanggahan disenaraikan untuk disemak oleh manusia.');
+t('One event, 22 different headlines',
+  'Satu peristiwa, 22 tajuk berbeza');
+t('News outlets describe the same event in different words and in two languages. The site groups reports that mean the same thing, so readers see one story instead of many copies.',
+  'Portal berita menerangkan peristiwa yang sama dengan ayat berbeza dan dalam dua bahasa. Laman ini mengumpulkan laporan yang sama maksudnya, jadi pembaca melihat satu berita, bukan banyak salinan.');
+t('duplicate complaints, support tickets or customer records.',
+  'aduan, tiket sokongan atau rekod pelanggan yang berulang.');
+t('Headlines are matched by shared words first, then by meaning with Gemini embeddings. The cut-off was set by checking real headlines: 0.95 similarity within a language, 0.93 between Malay and English. Any lower and separate Budget announcements began to merge. Outlets tied to a state government are shown but not counted when a story is marked as trending.',
+  'Tajuk dipadankan mengikut perkataan yang sama dahulu, kemudian mengikut makna menggunakan embedding Gemini. Ambang ditetapkan dengan menyemak tajuk sebenar: persamaan 0.95 dalam bahasa yang sama, 0.93 antara bahasa Melayu dengan bahasa Inggeris. Jika lebih rendah, pengumuman Belanjawan yang berlainan mula bergabung. Portal yang berkaitan dengan kerajaan negeri dipaparkan, tetapi tidak dikira semasa menentukan berita hangat.');
+t('AI answers that must show their source',
+  'Jawapan AI yang wajib menunjukkan sumber');
+t('AI can sound sure and still be wrong. Here it may only use facts the site already holds, and every sentence links to its source so readers can check it.',
+  'AI boleh kedengaran yakin walaupun salah. Di sini, AI hanya boleh menggunakan fakta yang sudah ada dalam laman, dan setiap ayat dipautkan kepada sumbernya supaya pembaca boleh menyemak.');
+t('a staff assistant that answers from your own documents.',
+  'pembantu kakitangan yang menjawab berdasarkan dokumen syarikat anda sendiri.');
+t('The site finds the facts in its own data and numbers them, and the model only turns them into sentences. A sentence that cites no valid fact, or contains a number missing from the fact it cites, is removed before it is shown.',
+  'Laman ini mencari fakta dalam datanya sendiri dan menomborkannya, dan model hanya menyusunnya menjadi ayat. Ayat yang tidak merujuk fakta yang sah, atau mengandungi angka yang tiada dalam fakta yang dirujuk, dibuang sebelum dipaparkan.');
+t('Finding your area without taking your location',
+  'Mencari kawasan anda tanpa mengambil lokasi anda');
+t('Visitors can share their location to find their representative. The check happens on their own phone or computer, and the coordinates are not sent to the server.',
+  'Pelawat boleh berkongsi lokasi untuk mencari wakil rakyat mereka. Semakan dibuat pada telefon atau komputer mereka sendiri, dan koordinat tidak dihantar ke pelayan.');
+t('services that handle customer data and should hold as little of it as possible.',
+  'perkhidmatan yang mengendalikan data pelanggan dan perlu menyimpan sesedikit mungkin.');
+t('Seat boundaries are sent to the browser as GeoJSON, and a point-in-polygon check runs there. Public pages set no cookies.',
+  'Sempadan kerusi dihantar ke pelayar sebagai GeoJSON, dan semakan titik dalam poligon dijalankan di situ. Halaman awam tidak menetapkan kuki.');
+t('Changing the site without breaking it',
+  'Mengubah laman tanpa merosakkannya');
+t('Every change is tested automatically before visitors see it. If a test fails, the change stays out and the live site carries on as it was.',
+  'Setiap perubahan diuji secara automatik sebelum dilihat pelawat. Jika satu ujian gagal, perubahan itu tidak dilancarkan dan laman sebenar terus berjalan seperti biasa.');
+t('updating a system your staff use every day.',
+  'mengemas kini sistem yang digunakan oleh kakitangan anda setiap hari.');
+t('<summary>Technical detail</summary>',
+  '<summary>Butiran teknikal</summary>');
 
-// Uros
-t('alt="Uros dashboard with finance, notes and diary"', 'alt="Papan pemuka Uros dengan kewangan, nota dan diari"');
-t('alt="Uros spending by category chart"', 'alt="Carta perbelanjaan mengikut kategori dalam Uros"');
-t('alt="Uros diary calendar"', 'alt="Kalendar diari Uros"');
-t('<p class="project-kind">My own app · Personal organiser</p>', '<p class="project-kind">Aplikasi sendiri · Pengurus diri</p>');
-t('A private personal organiser: track spending against a monthly budget, keep notes and write a diary, all in one app. Published on Google Play, with a web version too, in English and Malay.',
-  'Aplikasi pengurus diri yang peribadi: menjejak perbelanjaan berbanding bajet bulanan, menyimpan nota dan menulis diari dalam satu aplikasi. Diterbitkan di Google Play, turut tersedia dalam versi web, dalam bahasa Inggeris dan bahasa Melayu.');
-t('<dt>Available on</dt><dd>Google Play and the web</dd>', '<dt>Tersedia di</dt><dd>Google Play dan web</dd>');
-t('<li>Spending tracked by category, monthly budgets, charts and PDF reports</li>', '<li>Perbelanjaan dijejak mengikut kategori, bajet bulanan, carta dan laporan PDF</li>');
-t('<li>Notes you can pin and search, with a private PIN for sensitive ones</li>', '<li>Nota yang boleh disemat dan dicari, dengan PIN peribadi bagi nota sulit</li>');
-t('<li>A daily diary with a calendar view</li>', '<li>Diari harian dengan paparan kalendar</li>');
-t('<li>Sign-in with Google or email, optional two-step verification, and a list of signed-in devices you can sign out remotely</li>',
-  '<li>Log masuk dengan Google atau e-mel, pengesahan dua langkah pilihan, dan senarai peranti yang sedang log masuk yang boleh dilog keluar dari jauh</li>');
-t('<li>Optional spending alerts on Telegram, plus light and dark themes</li>', '<li>Makluman perbelanjaan melalui Telegram (pilihan), serta tema cerah dan gelap</li>');
-t('<li>An Android app made with Flutter and published on Google Play, and a web version made with React, both running on a Spring Boot backend</li>',
-  '<li>Aplikasi Android yang dibina dengan Flutter dan diterbitkan di Google Play, serta versi web yang dibina dengan React; kedua-duanya menggunakan sistem belakang Spring Boot</li>');
-t('>Get it on Google Play <span aria-hidden="true">↗</span></a>', '>Dapatkan di Google Play <span aria-hidden="true">↗</span></a>');
-t('>Open the web version <span aria-hidden="true">↗</span></a>', '>Buka versi web <span aria-hidden="true">↗</span></a>');
-t('aria-label="Open Uros on Google Play"', 'aria-label="Buka Uros di Google Play"');
-
-// mySekilas: how it works
-t("                        <details class=\"how-it-works\">\n                            <summary>How it works <span class=\"how-note\">(for technical readers)</span></summary>\n                            <ul>\n                                <li><strong>Collecting news.</strong> A Laravel scheduler job reads the RSS feeds of 21 Malaysian news portals every five minutes. Articles are kept for 14 days; the site shows the last 72 hours through a JSON endpoint that browsers poll every minute.</li>\n                                <li><strong>Grouping the same story.</strong> Headlines are grouped in two passes: shared words (at least three, covering 60% of the shorter headline, within 48 hours), then meaning, using Gemini text embeddings to join reports worded differently or written in another language. An issue is marked “hot” when three or more independent portals cover it; state-government media are not counted.</li>\n                                <li><strong>State and topic.</strong> Each story is tagged with states and constituencies from state names, seat names and an index of place names (GeoNames). The place a report was filed from is used only when the headline and text name no state. Topics come from the portal’s section and topic keywords.</li>\n                                <li><strong>Summaries.</strong> For issues covered by three or more portals, Google Gemini writes a short summary from the reports’ text, where portals allow it to be read (at most 20 an hour). Daily, weekly and monthly round-ups are generated each morning.</li>\n                                <li><strong>The map.</strong> Leaflet with GeoJSON boundaries. The 16 states load first (89 KB compressed). The parliamentary (268 KB) and state-seat (414 KB) layers load only when opened, so the first visit stays light.</li>\n                                <li><strong>“Who is my YB?”</strong> Finds the constituency by checking the user’s location against the boundaries in the browser (point-in-polygon), so the location never reaches the server.</li>\n                                <li><strong>Official data.</strong> Representatives are taken from the official Parliament portal and state assembly websites. Heads of state governments are verified against official portals where available, otherwise against recent news reports, and the page shows which, with the date checked.</li>\n                            </ul>\n                            <h4>Hardest problem</h4>\n                            <p>Grouping the same story across portals. Twenty-one portals word the same event differently, sometimes in another language, and the “hot” score depends entirely on getting this right: too loose merges unrelated stories, too strict counts one story several times. Word matching alone missed paraphrases and English reports, so a second pass compares the meaning of headlines using embeddings. The threshold (0.95) was set by checking real headline pairs; at 0.94, different Budget announcements began to merge. The free embedding quota (1,000 headlines a day) was smaller than the ~1,300 articles a day, so only one representative per word-group is sent, usage is capped at 950 in any rolling 24 hours, and articles older than 12 hours no longer use quota. Two limits remain: only headlines are compared, and the word pass can still join two reports from the same portal about different places.</p>\n                        </details>",
-  "                        <details class=\"how-it-works\">\n                            <summary>Cara ia berfungsi <span class=\"how-note\">(untuk pembaca teknikal)</span></summary>\n                            <ul>\n                                <li><strong>Mengumpul berita.</strong> Tugas berjadual Laravel membaca suapan RSS daripada 21 portal berita Malaysia setiap lima minit. Artikel disimpan selama 14 hari; laman memaparkan berita 72 jam terakhir melalui titik akhir JSON yang ditinjau oleh pelayar setiap minit.</li>\n                                <li><strong>Menggabungkan berita yang sama.</strong> Tajuk digabungkan dalam dua peringkat: perkataan yang dikongsi (sekurang-kurangnya tiga, meliputi 60% tajuk yang lebih pendek, dalam tempoh 48 jam), kemudian maksud, menggunakan embedding teks Gemini untuk menyatukan laporan yang berbeza susunan katanya atau ditulis dalam bahasa lain. Sesuatu isu ditanda “hangat” apabila tiga atau lebih portal bebas melaporkannya; media kerajaan negeri tidak dikira.</li>\n                                <li><strong>Negeri dan topik.</strong> Setiap berita ditag dengan negeri dan kawasan berdasarkan nama negeri, nama kerusi dan indeks nama tempat (GeoNames). Lokasi laporan itu dihantar hanya digunakan apabila tajuk dan teks tidak menyebut mana-mana negeri. Topik diambil daripada seksyen portal dan kata kunci topik.</li>\n                                <li><strong>Ringkasan.</strong> Bagi isu yang dilaporkan oleh tiga atau lebih portal, Google Gemini menulis ringkasan pendek berdasarkan teks laporan, sekiranya portal membenarkannya dibaca (maksimum 20 sejam). Rumusan harian, mingguan dan bulanan dijana setiap pagi.</li>\n                                <li><strong>Peta.</strong> Leaflet dengan sempadan GeoJSON. Sempadan 16 negeri dimuatkan dahulu (89 KB dimampatkan). Lapisan Parlimen (268 KB) dan DUN (414 KB) hanya dimuatkan apabila dibuka, supaya lawatan pertama kekal ringan.</li>\n                                <li><strong>“Siapa YB saya?”</strong> Mencari kawasan dengan menyemak lokasi pengguna berbanding sempadan di dalam pelayar (point-in-polygon), jadi lokasi tidak sampai ke pelayan.</li>\n                                <li><strong>Data rasmi.</strong> Wakil rakyat diambil daripada portal rasmi Parlimen dan laman web Dewan Undangan Negeri. Ketua kerajaan negeri disahkan dengan portal rasmi jika ada, jika tidak dengan laporan berita terkini, dan halaman menunjukkan sumber yang digunakan berserta tarikh semakan.</li>\n                            </ul>\n                            <h4>Masalah paling sukar</h4>\n                            <p>Menggabungkan berita yang sama merentas portal. Dua puluh satu portal melaporkan peristiwa yang sama dengan susunan kata yang berbeza, kadangkala dalam bahasa lain, dan skor “hangat” bergantung sepenuhnya pada ketepatan penggabungan ini: terlalu longgar akan menggabungkan berita yang tidak berkaitan, terlalu ketat akan mengira satu berita beberapa kali. Padanan perkataan sahaja terlepas parafrasa dan laporan bahasa Inggeris, jadi peringkat kedua membandingkan maksud tajuk menggunakan embedding. Ambang (0.95) ditetapkan dengan menyemak pasangan tajuk sebenar; pada 0.94, pengumuman Belanjawan yang berbeza mula bergabung. Kuota embedding percuma (1,000 tajuk sehari) lebih kecil daripada kira-kira 1,300 artikel sehari, jadi hanya satu wakil bagi setiap kumpulan perkataan dihantar, penggunaan dihadkan kepada 950 dalam mana-mana tempoh 24 jam bergerak, dan artikel yang berusia lebih 12 jam tidak lagi menggunakan kuota. Dua had masih wujud: hanya tajuk yang dibandingkan, dan peringkat padanan perkataan masih boleh menggabungkan dua laporan daripada portal yang sama tentang tempat yang berbeza.</p>\n                        </details>");
-
-// Uros: how it works
-t("                        <details class=\"how-it-works\">\n                            <summary>How it works <span class=\"how-note\">(for technical readers)</span></summary>\n                            <ul>\n                                <li><strong>One API, two apps.</strong> A Spring Boot REST API on Render serves both the Flutter Android app and the React web app (Vite, on Vercel), so finance, notes and diary data stay the same on phone and computer. Data lives in PostgreSQL (Supabase), with optional Redis (Upstash) for sessions. Vercel forwards <code>/api</code> to Render, so the browser treats the API as the same site.</li>\n                                <li><strong>Sign-in and sessions.</strong> Access tokens are short-lived JWTs (15 minutes). Refresh tokens rotate on every use and are stored only as SHA-256 hashes. The web app also uses a CSRF token. No token is ever handed to the app code: both travel as httpOnly, Secure cookies. On Android those cookies are kept encrypted with <code>flutter_secure_storage</code>. Every signed-in device is listed as a session, and the user can sign out of all the others from one place.</li>\n                                <li><strong>Two-step verification.</strong> Optional TOTP (authenticator app) with a guided setup, its own sign-in step and 8 backup codes. Google sign-in can create an account or link to an existing one. If the email already belongs to an account, nothing is linked until the user confirms.</li>\n                                <li><strong>Private PIN.</strong> Sensitive notes and diary entries stay locked behind a 6-digit PIN, stored only as a BCrypt hash. Unlocking gives a signed token in its own httpOnly cookie, valid for 5, 10, 15 or 30 minutes, and the user can lock again at once. After 5 wrong tries the PIN is locked for 15 minutes.</li>\n                                <li><strong>Finance.</strong> Expenses by category against a monthly budget, charts (Recharts on the web), and PDF reports. The PDFs are built on the device: jsPDF on the web, the <code>pdf</code> package in Flutter. The server only supplies the data.</li>\n                                <li><strong>Telegram bot.</strong> To link an account, the user gets a 6-digit code in the app that expires after 10 minutes and sends it to the bot. One Telegram chat links to one account. The bot then answers questions about spending in English or Malay, such as today, this month, by category or budget status. In production it receives messages through a secret webhook. When the server wakes from sleep, it first handles any messages that arrived while it was down.</li>\n                                <li><strong>Two languages and currencies.</strong> English and Malay (i18next on the web, easy_localization in Flutter), with the currency set per user from 19 supported currencies. Currency only changes how amounts are shown; nothing is converted.</li>\n                            </ul>\n                            <h4>Hardest problem</h4>\n                            <p>Keeping users signed in without opening a security hole. Each refresh token works only once, and reusing an old one is treated as theft, so every session for that user is signed out. But the Flutter app often sends several requests at once. When the access token expired, each of them tried to refresh with the same token, and the second attempt looked like theft and signed the user out. The fix is a 60-second grace window: an old token reused within 60 seconds gets a fresh token instead of a sign-out, and only reuse after that is treated as an attack. The web app also shares a single refresh between all waiting requests.</p>\n                        </details>",
-  "                        <details class=\"how-it-works\">\n                            <summary>Cara ia berfungsi <span class=\"how-note\">(untuk pembaca teknikal)</span></summary>\n                            <ul>\n                                <li><strong>Satu API, dua aplikasi.</strong> API REST Spring Boot di Render melayani aplikasi Android Flutter dan aplikasi web React (Vite, di Vercel), jadi data kewangan, nota dan diari kekal sama di telefon dan komputer. Data disimpan dalam PostgreSQL (Supabase), dengan Redis (Upstash) sebagai pilihan untuk sesi. Vercel memajukan <code>/api</code> ke Render, jadi pelayar menganggap API berada di laman yang sama.</li>\n                                <li><strong>Log masuk dan sesi.</strong> Token akses ialah JWT jangka pendek (15 minit). Token muat semula ditukar setiap kali digunakan dan disimpan hanya sebagai cincangan SHA-256. Aplikasi web turut menggunakan token CSRF. Tiada token yang diserahkan kepada kod aplikasi: kedua-duanya dihantar sebagai kuki httpOnly dan Secure. Di Android, kuki tersebut disimpan secara tersulit dengan <code>flutter_secure_storage</code>. Setiap peranti yang log masuk disenaraikan sebagai sesi, dan pengguna boleh log keluar daripada semua sesi lain dari satu tempat.</li>\n                                <li><strong>Pengesahan dua langkah.</strong> TOTP pilihan (aplikasi pengesah) dengan persediaan berpandu, langkah log masuk tersendiri dan 8 kod sandaran. Log masuk Google boleh mencipta akaun atau memautkannya kepada akaun sedia ada. Jika e-mel itu sudah dimiliki oleh sesuatu akaun, tiada apa-apa yang dipautkan sehingga pengguna mengesahkannya.</li>\n                                <li><strong>PIN peribadi.</strong> Nota dan catatan diari yang sensitif dikunci dengan PIN 6 digit yang disimpan hanya sebagai cincangan BCrypt. Membuka kunci memberikan token bertandatangan dalam kuki httpOnly tersendiri, sah selama 5, 10, 15 atau 30 minit, dan pengguna boleh menguncinya semula serta-merta. Selepas 5 cubaan salah, PIN dikunci selama 15 minit.</li>\n                                <li><strong>Kewangan.</strong> Perbelanjaan mengikut kategori berbanding bajet bulanan, carta (Recharts di web) dan laporan PDF. PDF dibina di peranti: jsPDF di web dan pakej <code>pdf</code> dalam Flutter. Pelayan hanya membekalkan data.</li>\n                                <li><strong>Bot Telegram.</strong> Untuk memautkan akaun, pengguna mendapat kod 6 digit dalam aplikasi yang tamat tempoh selepas 10 minit, lalu menghantarnya kepada bot. Satu sembang Telegram dipautkan kepada satu akaun sahaja. Bot kemudian menjawab soalan tentang perbelanjaan dalam bahasa Inggeris atau bahasa Melayu, seperti perbelanjaan hari ini, bulan ini, mengikut kategori atau status bajet. Dalam sistem sebenar, bot menerima mesej melalui webhook rahsia. Apabila pelayan bangun daripada tidur, ia terlebih dahulu memproses mesej yang tiba semasa ia tidak aktif.</li>\n                                <li><strong>Dua bahasa dan mata wang.</strong> Bahasa Inggeris dan bahasa Melayu (i18next di web, easy_localization dalam Flutter), dengan mata wang ditetapkan bagi setiap pengguna daripada 19 mata wang yang disokong. Mata wang hanya mengubah cara amaun dipaparkan; tiada penukaran dibuat.</li>\n                            </ul>\n                            <h4>Masalah paling sukar</h4>\n                            <p>Memastikan pengguna kekal log masuk tanpa membuka ruang keselamatan. Setiap token muat semula hanya boleh digunakan sekali, dan penggunaan semula token lama dianggap sebagai kecurian, jadi semua sesi pengguna itu dilog keluar. Namun, aplikasi Flutter sering menghantar beberapa permintaan serentak. Apabila token akses tamat tempoh, setiap permintaan cuba memuat semula dengan token yang sama, dan cubaan kedua kelihatan seperti kecurian lalu melog keluar pengguna. Penyelesaiannya ialah tempoh tenggang 60 saat: token lama yang digunakan semula dalam tempoh 60 saat akan mendapat token baharu dan bukannya dilog keluar, dan hanya penggunaan semula selepas tempoh itu dianggap sebagai serangan. Aplikasi web juga berkongsi satu proses muat semula antara semua permintaan yang menunggu.</p>\n                        </details>");
-
-// NUJUM
-t('alt="NUJUM dashboard"', 'alt="Papan pemuka NUJUM"');
-t('<p class="project-kind">AI report writer for PR teams</p>', '<p class="project-kind">Penulis laporan AI untuk pasukan perhubungan awam</p>');
-t('A tool for public relations and communications teams. Give it a topic or a social media account, answer a few questions, and it writes a report on what people are saying and what may happen next, listing every source it used.',
-  'Alat untuk pasukan perhubungan awam dan komunikasi. Berikan topik atau akaun media sosial, jawab beberapa soalan, dan alat ini akan menulis laporan tentang perkara yang diperkatakan dan kemungkinan yang akan berlaku, berserta senarai semua sumber yang digunakan.');
-t('Going through news, posts and documents by hand took so long that warnings and advice often came too late.',
-  'Menyemak berita, hantaran dan dokumen secara manual mengambil masa yang terlalu lama sehingga amaran dan nasihat sering terlewat.');
-t('<li>Six kinds of report, from forecasts and social media account checks to fact-checking a claim</li>',
-  '<li>Enam jenis laporan, daripada ramalan dan semakan akaun media sosial hingga semakan fakta bagi sesuatu dakwaan</li>');
-t('<li>Teams can upload their own documents and ask questions about them, and each answer shows where the facts came from</li>',
-  '<li>Pasukan boleh memuat naik dokumen sendiri dan bertanya tentangnya; setiap jawapan menunjukkan sumber faktanya</li>');
-t('<li>A morning briefing and one screen that tracks every issue the team is watching</li>',
-  '<li>Taklimat pagi dan satu skrin yang memantau setiap isu yang diikuti oleh pasukan</li>');
-t('<li>Reports to download or share by link, with a free trial and paid monthly plans for teams</li>',
-  '<li>Laporan yang boleh dimuat turun atau dikongsi melalui pautan, dengan percubaan percuma dan pelan bulanan berbayar untuk pasukan</li>');
-t('<p>Work that used to be slow and done by hand now takes minutes, and every report lists the news, posts and files it was based on.</p>',
-  '<p>Kerja yang dahulunya lambat dan dibuat secara manual kini siap dalam beberapa minit, dan setiap laporan menyenaraikan berita, hantaran dan fail yang menjadi asasnya.</p>');
-
-// BINA
-t('alt="BINA conference ticketing page"', 'alt="Halaman tiket persidangan BINA"');
-t('<p class="project-kind">Online ticket sales</p>', '<p class="project-kind">Jualan tiket dalam talian</p>');
-t('The website where people sign up and buy tickets for BINA, a construction industry conference for Southeast Asia, held at MITEC in Kuala Lumpur.',
-  'Laman web tempat orang ramai mendaftar dan membeli tiket untuk BINA, persidangan industri pembinaan Asia Tenggara yang diadakan di MITEC, Kuala Lumpur.');
-t('Sign-ups and payments were handled by hand, which was slow and hard to keep track of with so many attendees.',
-  'Pendaftaran dan bayaran diuruskan secara manual, menjadikannya lambat dan sukar dipantau kerana peserta terlalu ramai.');
-t('<li>A page for each event in the conference</li>', '<li>Halaman bagi setiap acara dalam persidangan</li>');
-t('<li>Online sign-up and payment by online banking or card</li>', '<li>Pendaftaran dan bayaran dalam talian melalui perbankan dalam talian atau kad</li>');
-t('<li>Tickets sent to buyers digitally, with a record of what they bought</li>', '<li>Tiket dihantar kepada pembeli secara digital, berserta rekod pembelian</li>');
-t('<li>A back office where organisers see every order and ticket</li>', '<li>Ruang pentadbiran tempat penganjur melihat setiap pesanan dan tiket</li>');
-t('<p>Signing up, paying and getting a ticket all happen online now, and organisers manage everything from one place.</p>',
-  '<p>Pendaftaran, bayaran dan penerimaan tiket kini dibuat sepenuhnya dalam talian, dan penganjur menguruskan semuanya dari satu tempat.</p>');
-
-// ENADD
-t('alt="ENADD Logistics home page with container port photo"', 'alt="Laman utama ENADD Logistics dengan foto pelabuhan kontena"');
-t('<p class="project-kind">Freelance · Company website · Singapore</p>', '<p class="project-kind">Kerja bebas · Laman web syarikat · Singapura</p>');
-t('The company website for a Singapore shipping and logistics company: what they move, how they move it, and how to ask for a price.',
-  'Laman web korporat sebuah syarikat perkapalan dan logistik di Singapura: barang yang mereka hantar, cara penghantarannya dan cara meminta sebut harga.');
-t('<li>The full website, designed from scratch for an overseas client</li>', '<li>Laman web lengkap yang direka bentuk dari awal untuk klien luar negara</li>');
-t('<li>A page for each service: air and sea shipping, lorry transport between Malaysia and Singapore, warehousing and marine logistics</li>',
-  '<li>Halaman bagi setiap perkhidmatan: penghantaran udara dan laut, pengangkutan lori antara Malaysia dengan Singapura, pergudangan dan logistik marin</li>');
-t('<li>A "Get a quote" button on every page, so customers can ask for a price from anywhere on the site</li>',
-  '<li>Butang "Get a quote" (minta sebut harga) pada setiap halaman, supaya pelanggan boleh meminta harga dari mana-mana bahagian laman</li>');
-
-// Also live
-t('alt="MyGooners fan community home page"', 'alt="Laman utama komuniti peminat MyGooners"');
-t('<p class="project-kind">Fan website and online shop</p>', '<p class="project-kind">Laman peminat dan kedai dalam talian</p>');
-t('A Malay-language website for Arsenal fans with news, videos, a list of trusted service providers and an online shop. I built the website and the back office the team uses to run it.',
-  'Laman web berbahasa Melayu untuk peminat Arsenal yang memaparkan berita, video, senarai penyedia perkhidmatan yang dipercayai dan kedai dalam talian. Saya membina laman web ini serta ruang pentadbiran yang digunakan oleh pasukan untuk mengendalikannya.');
-t('<p class="mini-meta">Built at Intensiti Elemen, my employer</p>', '<p class="mini-meta">Dibina di Intensiti Elemen, majikan saya</p>');
-t('<div><dt>Built at</dt><dd>Intensiti Elemen, my employer</dd></div>', '<div><dt>Dibina di</dt><dd>Intensiti Elemen, majikan saya</dd></div>');
-t('alt="EST Group website"', 'alt="Laman web EST Group"');
-t('<p class="project-kind">Company website</p>', '<p class="project-kind">Laman web syarikat</p>');
-t('Website for a company that installs solar panels and electric car chargers. Staff can update the site themselves, and messages from the contact form go straight to their email.',
-  'Laman web sebuah syarikat yang memasang panel solar dan pengecas kereta elektrik. Kakitangan boleh mengemas kini laman sendiri, dan mesej daripada borang hubungan terus dihantar ke e-mel mereka.');
-t('alt="SMK Seremban 3 school website"', 'alt="Laman web sekolah SMK Seremban 3"');
-t('<p class="project-kind">School website</p>', '<p class="project-kind">Laman web sekolah</p>');
-t('The official website of a secondary school in Seremban. Teachers log in to post news and update school information, and each unit can only change its own pages.',
-  'Laman web rasmi sebuah sekolah menengah di Seremban. Guru log masuk untuk menyiarkan berita dan mengemas kini maklumat sekolah, dan setiap unit hanya boleh mengubah halamannya sendiri.');
-t('<p class="mini-meta">SMK Seremban 3</p>', '<p class="mini-meta">SMK Seremban 3</p>');
-
-
-// ---------- Capabilities ----------
-t('What I can do for a business, and where I have done it.', 'Apa yang boleh saya lakukan untuk perniagaan anda, dan di mana saya pernah melakukannya.');
-t('<h3>Take payments online</h3>', '<h3>Menerima bayaran dalam talian</h3>');
-t('<p>Customers pay by online banking or card and get a receipt, and the business sees every order. Monthly subscriptions too.</p>',
-  '<p>Pelanggan membayar melalui perbankan dalam talian atau kad dan menerima resit, manakala perniagaan dapat melihat setiap pesanan. Langganan bulanan juga boleh disediakan.</p>');
-t('Used in BINA, MyGooners, NUJUM · ToyyibPay, Stripe', 'Digunakan dalam BINA, MyGooners, NUJUM · ToyyibPay, Stripe');
-t('<h3>Put AI to useful work</h3>', '<h3>Menggunakan AI untuk kerja yang berfaedah</h3>');
-t('<p>AI that writes reports from real sources, answers questions from a company\'s own documents, and summarises the news. The "Ask my AI" button on this page is another example.</p>',
-  '<p>AI yang menulis laporan berdasarkan sumber sebenar, menjawab soalan berdasarkan dokumen syarikat sendiri dan meringkaskan berita. Butang "Tanya AI saya" pada halaman ini ialah satu lagi contoh.</p>');
-t('Used in NUJUM, mySekilas, this site · Google Gemini, OpenAI', 'Digunakan dalam NUJUM, mySekilas, laman ini · Google Gemini, OpenAI');
-t('<h3>Phone apps on Google Play</h3>', '<h3>Aplikasi telefon di Google Play</h3>');
-t('<p>An Android app published on Google Play, with a matching web version, so people can use it on their phone or computer.</p>',
-  '<p>Aplikasi Android yang diterbitkan di Google Play, berserta versi web yang sepadan, supaya pengguna boleh menggunakannya di telefon atau komputer.</p>');
-t('<p class="cap-proof">Used in Uros · Flutter, React, Spring Boot</p>', '<p class="cap-proof">Digunakan dalam Uros · Flutter, React, Spring Boot</p>');
-t('<h3>Maps and up-to-date information</h3>', '<h3>Peta dan maklumat terkini</h3>');
-t('<p>An interactive map, official figures checked against their source, and news gathered from many sites automatically.</p>',
-  '<p>Peta interaktif, angka rasmi yang disemak dengan sumbernya, dan berita yang dikumpulkan secara automatik daripada banyak laman.</p>');
-t('<p class="cap-proof">Used in mySekilas</p>', '<p class="cap-proof">Digunakan dalam mySekilas</p>');
-t('<h3>Let staff update their own site</h3>', '<h3>Kakitangan boleh mengemas kini laman sendiri</h3>');
-t('<p>A simple back office where staff without IT skills post news and change details themselves, and each team can only change its own pages.</p>',
-  '<p>Ruang pentadbiran ringkas yang membolehkan kakitangan tanpa kemahiran IT menyiarkan berita dan menukar maklumat sendiri, dan setiap pasukan hanya boleh mengubah halamannya sendiri.</p>');
-t('Used in MyGooners, SMK Seremban 3, EST Group', 'Digunakan dalam MyGooners, SMK Seremban 3, EST Group');
-t('<h3>Keep it running after launch</h3>', '<h3>Memastikan sistem terus berjalan selepas dilancarkan</h3>');
-t('<p>Testing with real users before launch, putting systems online, moving them to new servers, updating them safely, backing up data, writing user guides and training the people who use them.</p>',
-  '<p>Menguji sistem bersama pengguna sebelum dilancarkan, melancarkannya, memindahkannya ke pelayan baharu, mengemas kininya dengan selamat, membuat sandaran data, menulis panduan pengguna dan melatih pengguna.</p>');
-t('Day to day at Intensiti Elemen · Linux, AWS, cPanel, GitHub Actions', 'Kerja harian di Intensiti Elemen · Linux, AWS, cPanel, GitHub Actions');
-t('For technical readers: the tools behind the work.', 'Untuk pembaca teknikal: alat yang digunakan dalam kerja saya.');
-t('<h3>Core, used in production</h3>', '<h3>Teras, digunakan dalam sistem sebenar</h3>');
-t('<h3>Servers and hosting, used at work</h3>', '<h3>Pelayan dan pengehosan, digunakan di tempat kerja</h3>');
-t('Bash scripts, Netdata</p>', 'skrip Bash, Netdata</p>');
-t('<h3>Integrations</h3>', '<h3>Integrasi</h3>');
-t('Google Gemini and OpenAI APIs', 'API Google Gemini dan OpenAI');
-t('SMTP email', 'e-mel SMTP');
-t('<h3>Familiar, from side projects and testing</h3>', '<h3>Biasa digunakan, daripada projek sampingan dan pengujian</h3>');
-t('<h3>Languages</h3>', '<h3>Bahasa</h3>');
-t('<p>Malay, English</p>', '<p>Bahasa Melayu, bahasa Inggeris</p>');
+// ---------- Skills ----------
+t('What I can bring to a team', 'Kemahiran yang boleh saya sumbangkan');
+t('<dt>Back end and data</dt>', '<dt>Bahagian belakang dan data</dt>');
+t('Imports, scheduled jobs, APIs, caching and data checks.', 'Import data, kerja berjadual, API, cache dan semakan data.');
+t('<dt>Front end</dt>', '<dt>Bahagian hadapan</dt>');
+t('Interactive maps, phone layouts, keyboard access, two languages.', 'Peta interaktif, susun atur telefon, akses papan kekunci, dwibahasa.');
+t('<dt>AI features</dt>', '<dt>Ciri AI</dt>');
+t('Gemini and OpenAI APIs. Summaries, search by meaning and answers with sources, with limits on use and cost.',
+  'API Gemini dan OpenAI. Ringkasan, carian mengikut makna dan jawapan bersumber, dengan had penggunaan dan kos.');
+t('<dt>Testing and release</dt>', '<dt>Ujian dan pelancaran</dt>');
+t('Automated tests, Git, CI/CD with GitHub Actions. SIT and UAT with users at work.', 'Ujian automatik, Git, CI/CD dengan GitHub Actions. SIT dan UAT bersama pengguna di tempat kerja.');
+t('<dt>Servers and support</dt>', '<dt>Pelayan dan sokongan</dt>');
+t('Monitoring, backups, migrations and fixing problems after launch.', 'Pemantauan, sandaran, migrasi dan pembetulan masalah selepas pelancaran.');
+t('<dt>Working with people</dt>', '<dt>Bekerja dengan orang</dt>');
+t('Gathering requirements, writing manuals and SOPs, training staff. Malay and English.', 'Mengumpulkan keperluan, menulis manual dan SOP, melatih kakitangan. Bahasa Melayu dan bahasa Inggeris.');
+t('I have also used Flutter, Java, Spring Boot, Moodle, Stripe, ToyyibPay, Redis and Docker.', 'Saya juga pernah menggunakan Flutter, Java, Spring Boot, Moodle, Stripe, ToyyibPay, Redis dan Docker.');
 
 // ---------- About ----------
 t('alt="Portrait of Zahir"', 'alt="Potret Zahir"');
-t('Shipping production software since October 2024.', 'Membina perisian untuk pengguna sebenar sejak Oktober 2024.');
-t('<p>I studied software development at UTeM and went straight into production work: six months as an intern at VX Ventures, then full-time at Intensiti Elemen since May 2025.</p>',
-  '<p>Saya mempelajari pembangunan perisian di UTeM dan terus bekerja dengan sistem sebenar: enam bulan sebagai pelatih di VX Ventures, kemudian bekerja sepenuh masa di Intensiti Elemen sejak Mei 2025.</p>');
-t('<p>I also take freelance work, most recently the website for ENADD Logistics in Singapore, and I build my own products like mySekilas and Uros.</p>',
-  '<p>Saya juga menerima kerja bebas, yang terbaharu ialah laman web ENADD Logistics di Singapura, dan membina produk sendiri seperti mySekilas dan Uros.</p>');
-t('<p>I handle the whole job, not just the code: I find out what is needed, build it, put it online, and teach people to use it. When something stops working, I am the one who fixes it.</p>',
-  '<p>Saya mengendalikan keseluruhan kerja, bukan sekadar menulis kod: mengenal pasti keperluan, membinanya, melancarkannya dan mengajar pengguna. Apabila sesuatu tidak berfungsi, sayalah yang membaikinya.</p>');
-t('<p>I am not tied to one tool. I use whatever fits the project, and pick up new ones when it needs them.</p>',
-  '<p>Saya tidak terikat pada satu alat sahaja. Saya menggunakan apa-apa yang sesuai dengan projek, dan mempelajari alat baharu apabila diperlukan.</p>');
-t('<h3 class="history-title">Experience</h3>', '<h3 class="history-title">Pengalaman</h3>');
-t('<p class="history-when">May 2025 to now</p>', '<p class="history-when">Mei 2025 hingga kini</p>');
-t('<p class="history-what">Software developer, Intensiti Elemen</p>', '<p class="history-what">Pembangun perisian, Intensiti Elemen</p>');
-t("<p class=\"history-detail\">Build and maintain the company's web products in Laravel, PHP, MySQL and PostgreSQL. Handle payments, AI features, automated builds with GitHub Actions, deploys, migrations, production support and the team's NAS backups.</p>",
-  '<p class="history-detail">Membina dan menyelenggara produk web syarikat menggunakan Laravel, PHP, MySQL dan PostgreSQL. Mengendalikan sistem pembayaran, ciri AI, binaan automatik dengan GitHub Actions, pelancaran, migrasi pangkalan data, sokongan sistem dan sandaran NAS pasukan.</p>');
-t('<p class="history-when">Oct 2024 to Mar 2025</p>', '<p class="history-when">Oktober 2024 hingga Mac 2025</p>');
-t('<p class="history-what">Web developer intern, VX Ventures</p>', '<p class="history-what">Pelatih pembangun web, VX Ventures</p>');
-t('<p class="history-detail">Fixed bugs and tested live Laravel products for community, school and cooperative platforms, tested the Flutter app, and helped with deploys and database migrations.</p>',
-  '<p class="history-detail">Membaiki pepijat dan menguji produk Laravel yang sedang digunakan bagi platform komuniti, sekolah dan koperasi, menguji aplikasi Flutter, serta membantu pelancaran dan migrasi pangkalan data.</p>');
-t('<h3 class="history-title">Education</h3>', '<h3 class="history-title">Pendidikan</h3>');
-t('<p class="history-when">2021 to 2025</p>', '<p class="history-when">2021 hingga 2025</p>');
-t('<p class="history-what">BSc Computer Science (Software Development), UTeM</p>', '<p class="history-what">Ijazah Sarjana Muda Sains Komputer (Pembangunan Perisian), UTeM</p>');
-t('<p class="history-detail">Honours, CGPA 3.68</p>', '<p class="history-detail">Dengan Kepujian, PNGK 3.68</p>');
-t('<p class="history-what">Meta Front-End Developer and Meta Back-End Developer certificates</p>', '<p class="history-what">Sijil Meta Front-End Developer dan Meta Back-End Developer</p>');
-t('>Download the full résumé (PDF)</a>', '>Muat turun resume penuh (PDF)</a>');
+t('>About me</h2>', '>Tentang saya</h2>');
+t('<p>I have <span id="statExperience" data-year="year" data-years="years" data-month="month" data-months="months">1 year 8 months</span> of full-time experience, after a six-month internship and a degree in software development at UTeM. I handle the whole job: finding out what is needed, building it, putting it online and teaching people to use it.</p>',
+  '<p>Saya mempunyai <span id="statExperience" data-year="tahun" data-years="tahun" data-month="bulan" data-months="bulan">1 tahun 8 bulan</span> pengalaman sepenuh masa, selepas latihan industri selama enam bulan dan ijazah pembangunan perisian di UTeM. Saya mengendalikan keseluruhan kerja: mengenal pasti keperluan, membina sistem, melancarkannya dan mengajar pengguna.</p>');
+t('>May 2025 to now<', '>Mei 2025 hingga kini<');
+t('<h3>Software developer, Intensiti Elemen</h3>', '<h3>Pembangun perisian, Intensiti Elemen</h3>');
+t("Build and maintain the company's web products in Laravel, PHP, MySQL and PostgreSQL. Handle payments, AI features, automated builds with GitHub Actions, deploys, migrations, production support and the team's NAS backups.",
+  'Membina dan menyelenggara produk web syarikat menggunakan Laravel, PHP, MySQL dan PostgreSQL. Mengendalikan sistem pembayaran, ciri AI, binaan automatik dengan GitHub Actions, pelancaran, migrasi pangkalan data, sokongan sistem dan sandaran NAS pasukan.');
+t('>Oct 2024 to Mar 2025<', '>Oktober 2024 hingga Mac 2025<');
+t('<h3>Web developer intern, VX Ventures</h3>', '<h3>Pelatih pembangun web, VX Ventures</h3>');
+t('Fixed bugs and tested live Laravel products for community, school and cooperative platforms, tested the Flutter app, and helped with deploys and database migrations.',
+  'Membaiki pepijat dan menguji produk Laravel yang sedang digunakan bagi platform komuniti, sekolah dan koperasi, menguji aplikasi Flutter, serta membantu pelancaran dan migrasi pangkalan data.');
+t('>2021 to 2025<', '>2021 hingga 2025<');
+t('<h3>BSc Computer Science (Software Development), UTeM</h3>', '<h3>Ijazah Sarjana Muda Sains Komputer (Pembangunan Perisian), UTeM</h3>');
+t('Honours, CGPA 3.68', 'Dengan Kepujian, PNGK 3.68');
+t('<h3>Meta Front-End Developer and Meta Back-End Developer certificates</h3>', '<h3>Sijil Meta Front-End Developer dan Meta Back-End Developer</h3>');
 
 // ---------- Contact ----------
-t('Need a website or mobile app built, or hiring a developer?', 'Perlukan laman web atau aplikasi mudah alih, atau sedang mencari pembangun?');
-t('<p>Email is the fastest way to reach me. Messages from this form go to the same inbox.</p>',
-  '<p>E-mel ialah cara paling cepat untuk menghubungi saya. Mesej daripada borang ini dihantar ke peti masuk yang sama.</p>');
-t('<p class="contact-place">Based in Petaling Jaya, Selangor</p>', '<p class="contact-place">Berpangkalan di Petaling Jaya, Selangor</p>');
+t('>Hiring a developer?</h2>', '>Sedang mencari pembangun?</h2>');
+t('I am looking for full-stack roles, or other roles that use web and mobile development, in the Klang Valley: in the office, hybrid or remote. I also take on freelance projects.',
+  'Saya mencari jawatan full-stack, atau jawatan lain yang melibatkan pembangunan web dan mudah alih, di Lembah Klang: di pejabat, hibrid atau jarak jauh. Saya juga menerima projek bebas.');
+t('Email is the fastest way to reach me. Messages from this form go to the same inbox.',
+  'E-mel ialah cara paling cepat untuk menghubungi saya. Mesej daripada borang ini dihantar ke peti masuk yang sama.');
 t('<label for="name">Your name</label>', '<label for="name">Nama anda</label>');
 t('<label for="email">Your email</label>', '<label for="email">E-mel anda</label>');
 t('<label for="subject">Subject</label>', '<label for="subject">Subjek</label>');
 t('<label for="message">Message</label>', '<label for="message">Mesej</label>');
-t('class="btn btn-primary">Send the message</button>', 'class="btn btn-primary">Hantar mesej</button>');
+t('>Send the message</button>', '>Hantar mesej</button>');
+t('Seat boundaries: Department of Statistics Malaysia', 'Sempadan kerusi: Jabatan Perangkaan Malaysia');
 
 // ---------- Chatbot ----------
-t('<h2 class="chatbot-title" id="chatbotTitle">Ask about my work</h2>', '<h2 class="chatbot-title" id="chatbotTitle">Tanya tentang kerja saya</h2>');
-t('<p class="chatbot-kicker">AI assistant trained on this site</p>', '<p class="chatbot-kicker">Pembantu AI berdasarkan kandungan laman ini</p>');
+t('id="chatbotTitle">Ask about my work</h2>', 'id="chatbotTitle">Tanya tentang kerja saya</h2>');
+t('AI assistant trained on this site', 'Pembantu AI berdasarkan kandungan laman ini');
 t('aria-label="Close chat"', 'aria-label="Tutup sembang"');
-t("Hi, I'm an AI version of Zahir. Ask me about my projects, the stack I use, or how to reach me.",
-  'Hai, saya versi AI Zahir. Tanyalah tentang projek saya, alat yang saya gunakan atau cara menghubungi saya.');
-t('<button type="button" data-chat-prompt="What projects have you built?">Which projects did you build?</button>',
-  '<button type="button" data-chat-prompt="Apakah projek yang pernah anda bina?">Projek apa yang anda bina?</button>');
-t('<button type="button" data-chat-prompt="What tech stack do you use?">What stack do you use?</button>',
-  '<button type="button" data-chat-prompt="Apakah teknologi yang anda gunakan?">Teknologi apa yang anda guna?</button>');
-t('<button type="button" data-chat-prompt="How can someone reach you for work?">How do I hire you?</button>',
-  '<button type="button" data-chat-prompt="Bagaimanakah cara menghubungi anda untuk urusan kerja?">Bagaimana hendak mengupah anda?</button>');
-t('<label class="visually-hidden" for="chatbotInput">Your message</label>', '<label class="visually-hidden" for="chatbotInput">Mesej anda</label>');
+t("Hi, I'm an AI version of Zahir. Ask me about SekilasJom, the tools I use, or how to reach me.",
+  'Hai, saya versi AI Zahir. Tanyalah tentang SekilasJom, alat yang saya gunakan atau cara menghubungi saya.');
+t('data-chat-prompt="How does SekilasJom work?">How does SekilasJom work?<', 'data-chat-prompt="Bagaimanakah SekilasJom berfungsi?">Bagaimana SekilasJom berfungsi?<');
+t('data-chat-prompt="What tech stack do you use?">What tools do you use?<', 'data-chat-prompt="Apakah teknologi yang anda gunakan?">Teknologi apa yang anda guna?<');
+t('data-chat-prompt="How can someone reach you for work?">How do I hire you?<', 'data-chat-prompt="Bagaimanakah cara menghubungi anda untuk urusan kerja?">Bagaimana hendak mengupah anda?<');
+t('for="chatbotInput">Your message</label>', 'for="chatbotInput">Mesej anda</label>');
 t('placeholder="Type a question"', 'placeholder="Taip soalan"');
-t('<button type="submit" class="chatbot-send">Send</button>', '<button type="submit" class="chatbot-send">Hantar</button>');
+t('class="chatbot-send">Send</button>', 'class="chatbot-send">Hantar</button>');
 t('<span class="chatbot-toggle-open">Ask my AI</span>', '<span class="chatbot-toggle-open">Tanya AI saya</span>');
 t('<span class="chatbot-toggle-close">Close</span>', '<span class="chatbot-toggle-close">Tutup</span>');
-
-// ---------- Script: experience in Malay ----------
-t('if (years === 0) return `${rem} mo`;', 'if (years === 0) return `${rem} bulan`;');
-t('if (rem === 0) return `${years} yr`;', 'if (rem === 0) return `${years} tahun`;');
-t('return `${years} yr ${rem} mo`;', 'return `${years} tahun ${rem} bulan`;');
 
 if (missing.length) {
     console.error('English text not found in index.html (update scripts/build-ms.mjs):');
